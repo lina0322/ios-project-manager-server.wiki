@@ -75,27 +75,44 @@
 ### Request
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 
 #### Request sample
 ```json
-json
+{
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null
+}
 ```
 
 ### Response
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|id|Number|할 일 고유 id 값|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
 #### Success sample
 ```json
-json
+{
+            "id": 3,
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null,
+            "last_modified": 1611121563.719116
+                }
 ```
+
 #### Error sample
 ```json
-json
+{
+    "error": "post 실패."
+}
 ```
 
 ## PUT - 할 일 수정하기1
@@ -106,29 +123,45 @@ json
 ### Request
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 
 #### Request sample
 ```json
-json
+{
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null
+}
 ```
 
 ### Response
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|id|Number|할 일 고유 id 값|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
 #### Success sample
 ```json
-json
-```
-#### Error sample
-```json
-json
+{
+            "id": 3,
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null,
+            "last_modified": 1611121563.719116
+                }
 ```
 
+#### Error sample
+```json
+{
+    "error": "put 실패."
+}
+```
 
 ## PATCH - 할 일 수정하기2
 > Path: /thing/:id  
@@ -138,27 +171,44 @@ json
 ### Request
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|title|String(Optional)|할 일 제목|
+|body|String(Optional)|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 
 #### Request sample
 ```json
-json
+{
+            "title":  null,
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null
+}
 ```
 
 ### Response
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|id|Number|할 일 고유 id 값|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
 #### Success sample
 ```json
-json
+{
+            "id": 3,
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null,
+            "last_modified": 1611121563.719116
+                }
 ```
+
 #### Error sample
 ```json
-json
+{
+    "error": "patch 실패."
+}
 ```
 
 
@@ -170,15 +220,28 @@ json
 ### Response
 |Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
+|id|Number|할 일 고유 id 값|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
 #### Success sample
 ```json
-json
+{
+            "id": 3,
+            "title": "TIL 작성하기",
+            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "deadline": null,
+            "last_modified": 1611121563.719116
+}
 ```
+
 #### Error sample
 ```json
-json
+{
+    "error": "delete 실패."
+}
 ```
 
 
@@ -187,8 +250,37 @@ json
 |--|--|--|
 |error|String|에러 내용|
 
+- error mock data
 ```json
 {
     "error": "mock data 오류입니다."
 }
 ```
+
+- post error
+```json
+{
+    "error": "post 실패."
+}
+```
+
+- patch error
+```json
+{
+    "error": "patch 실패."
+}
+```
+
+- delete error
+```json
+{
+    "error": "delete 실패."
+}
+```
+
+고민!
+- things/todo
+- things/doing
+- things/done
+
+세부적인 error 경우와 state code
