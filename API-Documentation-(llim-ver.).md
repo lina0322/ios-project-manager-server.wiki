@@ -23,6 +23,7 @@
 |id|Number|할 일 고유 id 값|
 |title|String|할 일 제목|
 |body|String|할 일 내용(1000자 이내)|
+|state|String|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 |last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
@@ -36,6 +37,7 @@
                     "id": 1,
                     "title": "태태의 볼펜 똥 치우기",
                     "body": "태태의 볼펜이 똥을 너무 자주 많이 싸네...\n또 똥치워야겠다...",
+                    "state": "todo",
                     "deadline": null,
                     "last_modified": 1611123563.719116
                 },
@@ -43,6 +45,7 @@
                     "id": 4,
                     "title": "일기쓰기",
                     "body": "난...ㄱㅏ끔...일ㄱㅣ를 쓴ㄷㅏ...",
+                    "state": "todo",
                     "deadline": 1611193563.719116,
                     "last_modified": 1611123563.719116
                 }
@@ -55,6 +58,7 @@
                     "id": 5,
                     "title": "라자냐 재료사러 가기",
                     "body": "라자냐면, 올리브유, 모짜렐라치즈, 살라미 또는 시판 햄, 가지, 양소이버섯, 다진마늘(1스푼), 양파(1/2개), 다진소고기(200g), 시판 토마토소스, 소금, 후추, 베샤멜소스 - 버터(40g), 밀가루(50g), 우유(250ml)",
+                    "state": "doing",
                     "deadline": 1611123563.719116,
                     "last_modified": 1611121563.719116
                 }
@@ -77,6 +81,7 @@
 |--|--|--|
 |title|String|할 일 제목|
 |body|String|할 일 내용(1000자 이내)|
+|state|String|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 
 #### Request sample
@@ -84,6 +89,7 @@
 {
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": "todo",
             "deadline": null
 }
 ```
@@ -104,6 +110,7 @@
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
             "deadline": null,
+            "state": "todo",
             "last_modified": 1611121563.719116
                 }
 ```
@@ -132,6 +139,7 @@
 {
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": "doing",
             "deadline": null
 }
 ```
@@ -151,6 +159,7 @@
             "id": 3,
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": "doing",
             "deadline": null,
             "last_modified": 1611121563.719116
                 }
@@ -180,6 +189,7 @@
 {
             "title":  null,
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": null,
             "deadline": null
 }
 ```
@@ -199,6 +209,7 @@
             "id": 3,
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": "todo",
             "deadline": null,
             "last_modified": 1611121563.719116
                 }
@@ -232,6 +243,7 @@
             "id": 3,
             "title": "TIL 작성하기",
             "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+            "state": "todo",
             "deadline": null,
             "last_modified": 1611121563.719116
 }
@@ -284,3 +296,20 @@
 - things/done
 
 세부적인 error 경우와 state code
+
+에러 내용	HTTP status code
+유효하지 않은 요청할 경우	400 Bad Request
+유효하지 않은 페이지를 요청할 경우	404 Not Found
+허용하지 않은 메서드를 요청할 경우	405 Method Not Allowed
+요청 시간 아웃	408 Request Timeout
+
+삭제 성공 204 No Content?
+실패 (유효하지 않은 id 값) 404 Not Found
+400 Bad Request 수정 실패(title 500자 이상, body1000자 이상 등)
+    "error": "Not Found"
+    "error": "title is required"
+    "error": "title is greater than maximum of 500 character(s)"
+    "error": "description is greater than maximum of 1000 character(s)"
+    "error": "state is not todo, doing, or done"
+    "error": "title is greater than maximum of 500 character(s)"
+    "error": "description is greater than maximum of 1000 character(s)"
