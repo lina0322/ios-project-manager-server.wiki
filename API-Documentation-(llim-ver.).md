@@ -87,10 +87,10 @@
 #### Request sample
 ```json
 {
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": "todo",
-            "deadline": null
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "todo",
+      "deadline": null
 }
 ```
 
@@ -106,19 +106,19 @@
 #### Success sample
 ```json
 {
-            "id": 3,
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "deadline": null,
-            "state": "todo",
-            "last_modified": 1611121563.719116
+      "id": 3,
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "deadline": null,
+      "state": "todo",
+      "last_modified": 1611121563.719116
                 }
 ```
 
 #### Error sample
 ```json
 {
-    "error": "post 실패."
+      "error": "post 실패."
 }
 ```
 
@@ -137,10 +137,10 @@
 #### Request sample
 ```json
 {
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": "doing",
-            "deadline": null
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "doing",
+      "deadline": null
 }
 ```
 
@@ -156,19 +156,19 @@
 #### Success sample
 ```json
 {
-            "id": 3,
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": "doing",
-            "deadline": null,
-            "last_modified": 1611121563.719116
-                }
+      "id": 3,
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "doing",
+      "deadline": null,
+      "last_modified": 1611121563.719116
+}
 ```
 
 #### Error sample
 ```json
 {
-    "error": "put 실패."
+      "error": "put 실패."
 }
 ```
 
@@ -187,10 +187,10 @@
 #### Request sample
 ```json
 {
-            "title":  null,
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": null,
-            "deadline": null
+      "title":  null,
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": null,
+      "deadline": null
 }
 ```
 
@@ -206,19 +206,19 @@
 #### Success sample
 ```json
 {
-            "id": 3,
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": "todo",
-            "deadline": null,
-            "last_modified": 1611121563.719116
-                }
+      "id": 3,
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "todo",
+      "deadline": null,
+      "last_modified": 1611121563.719116
+}
 ```
 
 #### Error sample
 ```json
 {
-    "error": "patch 실패."
+      "error": "patch 실패."
 }
 ```
 
@@ -240,19 +240,19 @@
 #### Success sample
 ```json
 {
-            "id": 3,
-            "title": "TIL 작성하기",
-            "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-            "state": "todo",
-            "deadline": null,
-            "last_modified": 1611121563.719116
+      "id": 3,
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "todo",
+      "deadline": null,
+      "last_modified": 1611121563.719116
 }
 ```
 
 #### Error sample
 ```json
 {
-    "error": "delete 실패."
+      "error": "delete 실패."
 }
 ```
 
@@ -265,28 +265,28 @@
 - error mock data
 ```json
 {
-    "error": "mock data 오류입니다."
+      "error": "mock data 오류입니다."
 }
 ```
 
 - post error
 ```json
 {
-    "error": "post 실패."
+      "error": "post 실패."
 }
 ```
 
 - patch error
 ```json
 {
-    "error": "patch 실패."
+      "error": "patch 실패."
 }
 ```
 
 - delete error
 ```json
 {
-    "error": "delete 실패."
+      "error": "delete 실패."
 }
 ```
 
