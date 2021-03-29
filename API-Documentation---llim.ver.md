@@ -19,7 +19,7 @@
 |state|String|할 일 상태|
 |list|Object Array|할 일 목록|
 |-|-|-|
-|id|Number|고유 id 값|
+|id|Number|할 일 고유 id 값|
 |title|String|할 일 제목|
 |body|String|할 일 내용(1000자 이내)|
 |deadline|Number|할 일 기한(unix_timestamp)|
