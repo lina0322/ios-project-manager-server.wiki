@@ -1,5 +1,5 @@
 # API Document
-> base_url: 아직 정해지지 않음!
+> **base_url**: 아직 정해지지 않음!
 >> 1. [GET - 할 일 가져오기](#GET---할-일-가져오기)  
 >> 2. [POST - 할 일 저장하기](#POST---할-일-저장하기) 
 >> 3. [PUT - 할 일 수정하기1](#PUT---할-일-수정하기1) 
@@ -10,7 +10,7 @@
 </br>
 
 ## GET - 할 일 가져오기
-> Path: /things  
+> Path: [base_url](#API-Document)/things  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
@@ -72,7 +72,7 @@
 ```
 
 ## POST - 할 일 저장하기
-> Path: /thing  
+> Path: [base_url](#API-Document)/thing  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
@@ -123,7 +123,7 @@
 ```
 
 ## PUT - 할 일 수정하기1
-> Path: /thing/:id  
+> Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
@@ -173,7 +173,7 @@
 ```
 
 ## PATCH - 할 일 수정하기2
-> Path: /thing/:id  
+> Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
@@ -224,7 +224,7 @@
 
 
 ## DELETE - 할 일 삭제하기
-> Path: /thing/:id  
+> Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
