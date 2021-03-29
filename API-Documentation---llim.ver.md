@@ -9,15 +9,21 @@
 </br>
 
 ## GET - 할 일 가져오기
-> Path: /things
+> Path: /things  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
 ### Response
-|제목|내용|임시|
+|Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
-|ㅎㅎ|ㅎㅎ|작업중|
+|state|String|할 일 상태|
+|list|Object Array|할 일 목록|
+|-|-|-|
+|id|Number|고유 id 값|
+|title|String|할 일 제목|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
 #### Success sample
 ```json
@@ -34,7 +40,7 @@ json
 > HTTP Status Error Code: 400
 
 ### Request
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -45,7 +51,7 @@ json
 ```
 
 ### Response
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -65,7 +71,7 @@ json
 > HTTP Status Error Code: 400
 
 ### Request
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -76,7 +82,7 @@ json
 ```
 
 ### Response
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -97,7 +103,7 @@ json
 > HTTP Status Error Code: 400
 
 ### Request
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -108,7 +114,7 @@ json
 ```
 
 ### Response
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
 |ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
@@ -129,9 +135,8 @@ json
 > HTTP Status Error Code: 400
 
 ### Response
-|파라미터|타입|설명|
+|Key|Type|Description|
 |--|--|--|
-|ㅎㅎ|ㅎㅎ|작업중|
 |ㅎㅎ|ㅎㅎ|작업중|
 
 #### Success sample
