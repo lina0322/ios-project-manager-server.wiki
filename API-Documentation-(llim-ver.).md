@@ -2,8 +2,7 @@
 > **base_url**: 아직 정해지지 않음!
 >> 1. [GET - 할 일 가져오기](#GET---할-일-가져오기)  
 >> 2. [POST - 할 일 저장하기](#POST---할-일-저장하기) 
->> 3. [PUT - 할 일 수정하기1](#PUT---할-일-수정하기1) 
->> 4. [PATCH - 할 일 수정하기2](#PATCH---할-일-수정하기2) 
+>> 4. [PATCH - 할 일 수정하기](#PATCH---할-일-수정하기) 
 >> 5. [DELETE - 할 일 삭제하기](#DELETE---할-일-삭제하기)  
 >> 6. [ERROR 정리](#ERROR-정리)
 
@@ -78,7 +77,7 @@
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
-### Request
+### Request Body
 |Key|Type|Description|
 |--|--|--|
 |title|String|할 일 제목(500자 이내)|
@@ -96,7 +95,7 @@
 }
 ```
 
-### Response
+### Response Body
 |Key|Type|Description|
 |--|--|--|
 |id|Number|할 일 고유 id 값|
@@ -124,62 +123,13 @@
 }
 ```
 
-## PUT - 할 일 수정하기1
+
+## PATCH - 할 일 수정하기
 > Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
-### Request
-|Key|Type|Description|
-|--|--|--|
-|title|String|할 일 제목(500자 이내)|
-|body|String|할 일 내용(1000자 이내)|
-|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
-
-#### Request sample
-```json
-{
-      "title": "TIL 작성하기",
-      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-      "state": "doing",
-      "deadline": null
-}
-```
-
-### Response
-|Key|Type|Description|
-|--|--|--|
-|id|Number|할 일 고유 id 값|
-|title|String|할 일 제목(500자 이내)|
-|body|String|할 일 내용(1000자 이내)|
-|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
-|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
-
-#### Success sample
-```json
-{
-      "id": 3,
-      "title": "TIL 작성하기",
-      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
-      "state": "doing",
-      "deadline": null,
-      "last_modified": 1611121563.719116
-}
-```
-
-#### Error sample
-```json
-{
-      "error": "put 실패."
-}
-```
-
-## PATCH - 할 일 수정하기2
-> Path: [base_url](#API-Document)/thing/:id  
-> HTTP Status Success Code: 200  
-> HTTP Status Error Code: 400
-
-### Request
+### Request Body
 |Key|Type|Description|
 |--|--|--|
 |title|String(Optional)|할 일 제목(500자 이내)|
@@ -196,7 +146,7 @@
 }
 ```
 
-### Response
+### Response Body
 |Key|Type|Description|
 |--|--|--|
 |id|Number|할 일 고유 id 값|
@@ -310,10 +260,61 @@
 삭제 성공 204 No Content?
 실패 (유효하지 않은 id 값) 404 Not Found
 400 Bad Request 수정 실패(title 500자 이상, body1000자 이상 등)
-    "error": "Not Found"
-    "error": "title is required"
-    "error": "title is greater than maximum of 500 character(s)"
-    "error": "description is greater than maximum of 1000 character(s)"
-    "error": "state is not todo, doing, or done"
-    "error": "title is greater than maximum of 500 character(s)"
-    "error": "description is greater than maximum of 1000 character(s)"
+    "error": "Not Found"  
+    "error": "제목이 필요합니다."  
+    "error": "제목은 500자를 초과할 수 없습니다."  
+    "error": "내용은 1000자를 초과할 수 없습니다."  
+    "error": "현재 상태 오류"
+
+
+
+
+## PUT - 할 일 수정하기1
+> Path: [base_url](#API-Document)/thing/:id  
+> HTTP Status Success Code: 200  
+> HTTP Status Error Code: 400
+
+### Request
+|Key|Type|Description|
+|--|--|--|
+|title|String|할 일 제목(500자 이내)|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+
+#### Request sample
+```json
+{
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "doing",
+      "deadline": null
+}
+```
+
+### Response
+|Key|Type|Description|
+|--|--|--|
+|id|Number|할 일 고유 id 값|
+|title|String|할 일 제목(500자 이내)|
+|body|String|할 일 내용(1000자 이내)|
+|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
+
+#### Success sample
+```json
+{
+      "id": 3,
+      "title": "TIL 작성하기",
+      "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+      "state": "doing",
+      "deadline": null,
+      "last_modified": 1611121563.719116
+}
+```
+
+#### Error sample
+```json
+{
+      "error": "put 실패."
+}
+```
