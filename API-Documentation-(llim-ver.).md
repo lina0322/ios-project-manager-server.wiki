@@ -11,7 +11,7 @@
 ## GET - 할 일 가져오기
 > Path: [base_url](#API-Document)/things  
 > HTTP Status Success Code: 200  
-> HTTP Status Error Code: 400
+> HTTP Status Error Code: 400  
 > Content-Type: application-json  
 
 ### Request Body - NOT Required
@@ -76,7 +76,7 @@
 ## POST - 할 일 저장하기
 > Path: [base_url](#API-Document)/thing  
 > HTTP Status Success Code: 200  
-> HTTP Status Error Code: 400
+> HTTP Status Error Code: 400  
 > Content-Type: application-json  
 
 ### Request Body
@@ -129,7 +129,7 @@
 ## PATCH - 할 일 수정하기
 > Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
-> HTTP Status Error Code: 400
+> HTTP Status Error Code: 400  
 > Content-Type: application-json  
 
 ### Request Body
@@ -182,7 +182,7 @@
 ## DELETE - 할 일 삭제하기
 > Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
-> HTTP Status Error Code: 400
+> HTTP Status Error Code: 400  
 > Content-Type: application-json  
 
 ### Request Body - NOT Required
