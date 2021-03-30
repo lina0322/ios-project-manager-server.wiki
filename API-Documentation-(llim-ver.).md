@@ -14,7 +14,9 @@
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
-### Response
+### Request Body - NOT Required
+
+### Response Body
 |Key|Type|Description|
 |--|--|--|
 |state|String|할 일 상태|
@@ -228,7 +230,9 @@
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
 
-### Response
+### Request Body - NOT Required
+
+### Response Body
 |Key|Type|Description|
 |--|--|--|
 |id|Number|할 일 고유 id 값|
