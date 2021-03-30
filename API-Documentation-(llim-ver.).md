@@ -134,6 +134,7 @@
 |--|--|--|
 |title|String(Optional)|할 일 제목(500자 이내)|
 |body|String(Optional)|할 일 내용(1000자 이내)|
+|state|String(Optional)|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 
 #### Request sample
