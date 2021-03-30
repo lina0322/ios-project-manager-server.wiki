@@ -79,12 +79,12 @@
 > Content-Type: application-json  
 
 ### Request Body
-|Key|Type|Description|
-|--|--|--|
-|title|String|할 일 제목(500자 이내)|
-|body|String|할 일 내용(1000자 이내)|
-|state|String|할 일 상태|
-|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|Key|Type|Requirement|Description|
+|--|--|--|--|
+|title|String|required|할 일 제목(500자 이내)|
+|body|String|required|할 일 내용(1000자 이내)|
+|state|String|required|할 일 상태|
+|deadline|Number|Optional|할 일 기한(unix_timestamp)|
 
 #### Request sample
 ```json
@@ -133,12 +133,12 @@
 > Content-Type: application-json  
 
 ### Request Body
-|Key|Type|Description|
+|Key|Type|Requirement|Description|
 |--|--|--|
-|title|String(Optional)|할 일 제목(500자 이내)|
-|body|String(Optional)|할 일 내용(1000자 이내)|
-|state|String(Optional)|할 일 상태|
-|deadline|Number(Optional)|할 일 기한(unix_timestamp)|
+|title|String|Optional|할 일 제목(500자 이내)|
+|body|String|Optional|할 일 내용(1000자 이내)|
+|state|String|Optional|할 일 상태|
+|deadline|Number|Optional|할 일 기한(unix_timestamp)|
 
 #### Request sample
 ```json
