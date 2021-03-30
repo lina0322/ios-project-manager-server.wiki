@@ -1,13 +1,13 @@
 # API Document
 > **base_url**: 아직 정해지지 않음!
->> 1. [GET - 할 일 조회하기](#GET---할-일-조회하기)  
+>> 1. [GET - 할 일 목록 조회하기](#GET---할-일-목록-조회하기)  
 >> 2. [POST - 할 일 저장하기](#POST---할-일-저장하기) 
 >> 3. [PATCH - 할 일 수정하기](#PATCH---할-일-수정하기) 
 >> 4. [DELETE - 할 일 삭제하기](#DELETE---할-일-삭제하기)  
 
 </br>
 
-## GET - 할 일 조회하기
+## GET - 할 일 목록 조회하기
 > Path: [base_url](#API-Document)/things  
 > HTTP METHOD: GET  
 > HTTP Status Success Code: 200  
