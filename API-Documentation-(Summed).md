@@ -14,7 +14,7 @@
 
 - HTTP METHOD: GET
 
-- Example) {baseURL}/list
+- Path: {baseURL}/list
 
 - Request Body - NOT Required
 
@@ -26,11 +26,11 @@
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
-    | Items         | Object Array     | 할 일의 상태별로 분리한 목록 묶음      |
+    | items         | Object Array     | 할 일의 상태별로 분리한 목록 묶음      |
     | state         | String           | 할 일 상태                             |
     | list          | Object Array     | 할 일 목록                             |
     | -             | -                | -                                      |
-    | Identifier    | Number           | 할 일 고유 id 값                       |
+    | identifier    | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
@@ -42,7 +42,7 @@
     | ------------- | ---------------- | -------------------------------------- |
     | items         | Object Array     | 할 일 목록                             |
     | -             | -                | -                                      |
-    | Identifier    | Number           | 할 일 고유 id 값                       |
+    | identifier    | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | state         | String           | 할 일 상태                             |
@@ -137,7 +137,7 @@
 
 - HTTP METHOD: POST
 
-- Example) {baseURL}/item
+- Path: {baseURL}/item
 
 - Request Body
 
@@ -231,7 +231,7 @@
     | title           | String | title of item               |
     | description     | String | description of item         |
     | due_date        | Number | UNIX Timestamp              |
-    | progress_status | String | progress status of item     |
+    | state           | String | progress status of item     |
     | last_updated    | Number | UNIX Timestamp              |
 
   - Success sample
@@ -259,12 +259,12 @@
 
 - Response Body
 
-  | Key           | Type             | Description                            |
-  | ------------- | ---------------- | -------------------------------------- |
-  | identifier    | Number           | 할 일 고유 id 값                       |
-  | title         | String           | 할 일 제목(500자 이내)                 |
-  | body          | String           | 할 일 내용(1000자 이내)                |
-  | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
-  | state         | String           | 할 일 상태                             |
-  | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
+  | Key           | Type   | Description                            |
+  | ------------- | -------| -------------------------------------- |
+  | identifier    | Number | 할 일 고유 id 값                       |
+  | title         | String | 할 일 제목(500자 이내)                 |
+  | body          | String | 할 일 내용(1000자 이내)                |
+  | deadline      | Number | 할 일 기한(unix_timestamp)             |
+  | state         | String | 할 일 상태                             |
+  | last_modified | Number | 마지막으로 수정된 날짜(unix_timestamp) |
 
