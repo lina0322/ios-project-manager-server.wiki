@@ -1,15 +1,16 @@
 # Project Manager API Documentation
 - base_url : 
 
-### [1. 할 일 목록 조회](#할-일-목록-조회)
+## 목차
+1. [할 일 목록 조회](#할-일-목록-조회)
 
-### [2. 할 일 등록](#할-일-등록)
+2. [할 일 등록](#할-일-등록)
 
-### [3. 할 일 수정](#할-일-수정)
+3. [할 일 수정](#할-일-수정)
 
-### [4. 할 일 삭제](#할-일-삭제)
+4. [할 일 삭제](#할-일-삭제)
 
-### [5. API 응답 객체 예시](#API-응답-객체-예시)
+5. [API 응답 객체 예시](#API-응답-객체-예시)
 
 ## 할 일 목록 조회
 
@@ -138,7 +139,7 @@
 
 - HTTP METHOD: POST
 
-- Path: {baseURL}/item
+- Path: {[base_url](#Project-Manage-API-Document)}/item
 
 - Request Body
 
@@ -196,7 +197,7 @@
 
 - HTTP METHOD: PATCH
 
-- Example) {baseURL}/item/{identifier}
+- Path: {[base_url](#Project-Manage-API-Document)}/item/{identifier}
 
 - Request Body
 
@@ -254,7 +255,7 @@
 
 - HTTP METHOD: DELETE
 
-- Example) {baseURL}/item/{identifier}
+- Path: {[base_url](#Project-Manage-API-Document)}/item/{identifier}
 
 - Request Body - NOT Required
 
