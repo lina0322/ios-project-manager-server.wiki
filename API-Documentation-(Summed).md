@@ -263,6 +263,8 @@
 
 - Response Body
 
+  - Content-Type: application-json
+
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
     | identifier    | Number           | 할 일 고유 id 값                       |
