@@ -12,6 +12,7 @@
 > Path: [base_url](#API-Document)/things  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
+> Content-Type: application-json  
 
 ### Request Body - NOT Required
 
@@ -76,6 +77,7 @@
 > Path: [base_url](#API-Document)/thing  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
+> Content-Type: application-json  
 
 ### Request Body
 |Key|Type|Description|
@@ -128,6 +130,7 @@
 > Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
+> Content-Type: application-json  
 
 ### Request Body
 |Key|Type|Description|
@@ -180,6 +183,7 @@
 > Path: [base_url](#API-Document)/thing/:id  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400
+> Content-Type: application-json  
 
 ### Request Body - NOT Required
 
