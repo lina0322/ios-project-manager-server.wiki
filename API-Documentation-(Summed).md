@@ -1,14 +1,14 @@
 # Project Manager API Documentation 목차
 
-### [1. 할 일 목록 조회](https://github.com/lina0322/ios-project-manager-server/wiki/API-Documentation-(innie-ver.)#할-일-목록-조회)
+### [1. 할 일 목록 조회](#할-일-목록-조회)
 
-### [2. 할 일 등록](https://github.com/lina0322/ios-project-manager-server/wiki/API-Documentation-(innie-ver.)#할-일-등록)
+### [2. 할 일 등록](#할-일-등록)
 
-### [3. 할 일 수정](https://github.com/lina0322/ios-project-manager-server/wiki/API-Documentation-(innie-ver.)#할-일-수정)
+### [3. 할 일 수정](#할-일-수정)
 
-### [4. 할 일 삭제](https://github.com/lina0322/ios-project-manager-server/wiki/API-Documentation-(innie-ver.)#할-일-삭제)
+### [4. 할 일 삭제](#할-일-삭제)
 
-### [5. API 응답 객체 예시](https://github.com/lina0322/ios-project-manager-server/wiki/API-Documentation-(innie-ver.)#API-응답-객체-예시)
+### [5. API 응답 객체 예시](#API-응답-객체-예시)
 
 ## 할 일 목록 조회
 
@@ -108,7 +108,7 @@
             "body": "태태의 볼펜이 똥을 너무 자주 많이 싸네...\n또 똥치워야겠다...",
             "deadline": null,
             "last_modified": 1611123563.719116,
-            "state" : "TODO",
+            "state": "TODO",
             "last_modified": 1621301220
         },
         {
@@ -116,15 +116,15 @@
             "title": "라자냐 재료사러 가기",
             "body": "라자냐면, 올리브유, 모짜렐라치즈, 살라미 또는 시판 햄, 가지, 양소이버섯, 다진마늘(1스푼), 양파(1/2개), 다진소고기(200g), 시판 토마토소스, 소금, 후추, 베샤멜소스 - 버터(40g), 밀가루(50g), 우유(250ml)",
             "deadline": 1611123563.719116,
-            "state" : "DOING",
+            "state": "DOING",
             "last_modified": 1611121563.719116
         },
         {
-          	"identifier": 4
-            "title" : "일기쓰기",
-            "body" : "난...ㄱㅏ끔...일ㄱㅣ를 쓴ㄷㅏ...",
-          	"deadline" : 1611193563.719116
-            "state" : "DONE",
+          	"identifier": 4,
+            "title": "일기쓰기",
+            "body": "난...ㄱㅏ끔...일ㄱㅣ를 쓴ㄷㅏ...",
+          	"deadline": 1611193563.719116,
+            "state": "DONE",
             "last_modified": 1611123563.719116,
         }
     	]
