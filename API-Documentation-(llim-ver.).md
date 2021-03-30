@@ -8,7 +8,7 @@
 </br>
 
 ## GET - 할 일 목록 조회하기
-> Path: [base_url](#API-Document)/things  
+> Path: [base_url](#API-Document)/items  
 > HTTP METHOD: GET  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400  
@@ -74,7 +74,7 @@
 ```
 
 ## POST - 할 일 저장하기
-> Path: [base_url](#API-Document)/thing  
+> Path: [base_url](#API-Document)/item  
 > HTTP METHOD: POST  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400  
@@ -129,7 +129,7 @@
 
 
 ## PATCH - 할 일 수정하기
-> Path: [base_url](#API-Document)/thing/:id  
+> Path: [base_url](#API-Document)/item/:id  
 > HTTP METHOD: PATCH  
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400  
@@ -184,7 +184,7 @@
 
 
 ## DELETE - 할 일 삭제하기
-> Path: [base_url](#API-Document)/thing/:id  
+> Path: [base_url](#API-Document)/item/:id  
 > HTTP METHOD: DELETE    
 > HTTP Status Success Code: 200  
 > HTTP Status Error Code: 400  
