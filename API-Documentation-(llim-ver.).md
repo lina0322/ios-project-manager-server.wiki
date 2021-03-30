@@ -2,9 +2,8 @@
 > **base_url**: 아직 정해지지 않음!
 >> 1. [GET - 할 일 가져오기](#GET---할-일-가져오기)  
 >> 2. [POST - 할 일 저장하기](#POST---할-일-저장하기) 
->> 4. [PATCH - 할 일 수정하기](#PATCH---할-일-수정하기) 
->> 5. [DELETE - 할 일 삭제하기](#DELETE---할-일-삭제하기)  
->> 6. [ERROR 정리](#ERROR-정리)
+>> 3. [PATCH - 할 일 수정하기](#PATCH---할-일-수정하기) 
+>> 4. [DELETE - 할 일 삭제하기](#DELETE---할-일-삭제하기)  
 
 </br>
 
@@ -215,6 +214,23 @@
 }
 ```
 
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+>> 6. [ERROR 정리](#ERROR-정리)
 
 ## ERROR 정리
 |Key|Type|Description|
