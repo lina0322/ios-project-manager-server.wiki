@@ -102,6 +102,7 @@
 |id|Number|할 일 고유 id 값|
 |title|String|할 일 제목(500자 이내)|
 |body|String|할 일 내용(1000자 이내)|
+|state|String|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 |last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
@@ -155,6 +156,7 @@
 |id|Number|할 일 고유 id 값|
 |title|String|할 일 제목(500자 이내)|
 |body|String|할 일 내용(1000자 이내)|
+|state|String|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 |last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
@@ -192,6 +194,7 @@
 |id|Number|할 일 고유 id 값|
 |title|String|할 일 제목(500자 이내)|
 |body|String|할 일 내용(1000자 이내)|
+|state|String|할 일 상태|
 |deadline|Number(Optional)|할 일 기한(unix_timestamp)|
 |last_modified|Number|마지막으로 수정된 날짜(unix_timestamp)|
 
