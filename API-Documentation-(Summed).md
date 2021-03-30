@@ -175,8 +175,9 @@
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
-    | state         | String           | progress status of item                |
+    | state         | String           | 할 일 상태                             |
     | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
+
 
   - Success sample
 
@@ -227,18 +228,19 @@
 
   - Content-Type: application-json
 
-    | Key             | Type   | Description                 |
-    | --------------- | ------ | --------------------------- |
-    | identifier      | Number | identifier of item resource |
-    | title           | String | title of item               |
-    | description     | String | description of item         |
-    | due_date        | Number | UNIX Timestamp              |
-    | state           | String | progress status of item     |
-    | last_updated    | Number | UNIX Timestamp              |
+    | Key           | Type             | Description                            |
+    | ------------- | ---------------- | -------------------------------------- |
+    | identifier    | Number           | 할 일 고유 id 값                       |
+    | title         | String           | 할 일 제목(500자 이내)                 |
+    | body          | String           | 할 일 내용(1000자 이내)                |
+    | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
+    | state         | String           | 할 일 상태                             |
+    | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
+
 
   - Success sample
 
-    ```
+    ```json
     {
           "identifier": 3,
           "title": "TIL 작성하기",
@@ -261,12 +263,24 @@
 
 - Response Body
 
-  | Key           | Type   | Description                            |
-  | ------------- | -------| -------------------------------------- |
-  | identifier    | Number | 할 일 고유 id 값                       |
-  | title         | String | 할 일 제목(500자 이내)                 |
-  | body          | String | 할 일 내용(1000자 이내)                |
-  | deadline      | Number | 할 일 기한(unix_timestamp)             |
-  | state         | String | 할 일 상태                             |
-  | last_modified | Number | 마지막으로 수정된 날짜(unix_timestamp) |
+    | Key           | Type             | Description                            |
+    | ------------- | ---------------- | -------------------------------------- |
+    | identifier    | Number           | 할 일 고유 id 값                       |
+    | title         | String           | 할 일 제목(500자 이내)                 |
+    | body          | String           | 할 일 내용(1000자 이내)                |
+    | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
+    | state         | String           | 할 일 상태                             |
+    | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
 
+  - Success sample
+
+    ```json
+    {
+          "identifier": 3,
+          "title": "TIL 작성하기",
+          "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
+          "state": "todo",
+          "deadline": null,
+          "last_modified": 1611121563.719116
+    }
+    ```
