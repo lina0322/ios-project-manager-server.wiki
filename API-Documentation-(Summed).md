@@ -15,7 +15,7 @@
 
 - HTTP METHOD: GET
 
-- Path: {[base_url](#Project-Manage-API-Document)}/list
+- Path: {[base_url](#Project-Manage-API-Document)}/items
 
 - Request Body - NOT Required
 
