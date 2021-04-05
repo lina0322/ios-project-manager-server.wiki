@@ -30,7 +30,7 @@
     | state         | String           | 할 일 상태                             |
     | list          | Object Array     | 할 일 목록                             |
     | -             | -                | -                                      |
-    | identifier    | Number           | 할 일 고유 id 값                       |
+    | id            | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
@@ -44,14 +44,14 @@
                 "state": "todo",
                 "list": [
                     {
-                        "identifier": 1,
+                        "id": 1,
                         "title": "태태의 볼펜 똥 치우기",
                         "body": "태태의 볼펜이 똥을 너무 자주 많이 싸네...\n또 똥치워야겠다...",
                         "deadline": null,
                         "last_modified": 1611123563.719116
                     },
                     {
-                        "identifier": 4,
+                        "id": 4,
                         "title": "일기쓰기",
                         "body": "난...ㄱㅏ끔...일ㄱㅣ를 쓴ㄷㅏ...",
                         "deadline": 1611193563.719116,
@@ -63,7 +63,7 @@
                 "state": "doing",
                 "list": [
                     {
-                        "identifier": 5,
+                        "id": 5,
                         "title": "라자냐 재료사러 가기",
                         "body": "라자냐면, 올리브유, 모짜렐라치즈, 살라미 또는 시판 햄, 가지, 양소이버섯, 다진마늘(1스푼), 양파(1/2개), 다진소고기(200g), 시판 토마토소스, 소금, 후추, 베샤멜소스 - 버터(40g), 밀가루(50g), 우유(250ml)",
                         "deadline": 1611123563.719116,
@@ -115,7 +115,7 @@
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
-    | identifier    | Number           | 할 일 고유 id 값                       |
+    | id            | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
@@ -127,7 +127,7 @@
 
     ```json
     {
-          "identifier": 3,
+          "id": 3,
           "title": "TIL 작성하기",
           "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
           "deadline": null,
@@ -174,7 +174,7 @@
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
-    | identifier    | Number           | 할 일 고유 id 값                       |
+    | id            | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
@@ -186,7 +186,7 @@
 
     ```json
     {
-          "identifier": 3,
+          "id": 3,
           "title": "TIL 작성하기",
           "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
           "state": "doing",
@@ -211,7 +211,7 @@
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
-    | identifier    | Number           | 할 일 고유 id 값                       |
+    | id            | Number           | 할 일 고유 id 값                       |
     | title         | String           | 할 일 제목(500자 이내)                 |
     | body          | String           | 할 일 내용(1000자 이내)                |
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
@@ -222,7 +222,7 @@
 
     ```json
     {
-          "identifier": 3,
+          "id": 3,
           "title": "TIL 작성하기",
           "body": "TIL을 작성하면\n오늘의 상큼한 마무리도 되고\n나중에 포트폴리오 용으로도 좋죠!",
           "state": "todo",
