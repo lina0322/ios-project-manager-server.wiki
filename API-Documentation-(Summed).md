@@ -1,5 +1,5 @@
 # Project Manager API Documentation
-- base_url : 
+- base_url : https://project-manager-llim.herokuapp.com
 
 ## 목차
 1. [할 일 목록 조회](#할-일-목록-조회)
@@ -27,7 +27,6 @@
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
-    | items         | Object Array     | 할 일의 상태별로 분리한 목록 묶음      |
     | state         | String           | 할 일 상태                             |
     | list          | Object Array     | 할 일 목록                             |
     | -             | -                | -                                      |
@@ -37,28 +36,10 @@
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
     | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
 
-  - case2
-
-    | Key           | Type             | Description                            |
-    | ------------- | ---------------- | -------------------------------------- |
-    | items         | Object Array     | 할 일 목록                             |
-    | -             | -                | -                                      |
-    | identifier    | Number           | 할 일 고유 id 값                       |
-    | title         | String           | 할 일 제목(500자 이내)                 |
-    | body          | String           | 할 일 내용(1000자 이내)                |
-    | state         | String           | 할 일 상태                             |
-    | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
-    | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
-
-  
-
-  
-
-  - Success sample case 1: state별로 분리한 배열 방식 [("state" = "todo" 인 case), ("state" = "doing" 인 case), ("state" = "done" 인 case)]
+  - Success sample case 1
 
     ```json
-    {
-    	"items": [
+    [
             {
                 "state": "todo",
                 "list": [
@@ -94,43 +75,8 @@
                 "state": "done",
                 "list": []
             }
-        ]
-    }
+    ]
     ```
-
-  - Success sample case 2: state별로 분리x, 여러 state의 item들의 배열
-
-    ```json
-    {
-      "items": [
-        {
-            "identifier": 1,
-            "title": "태태의 볼펜 똥 치우기",
-            "body": "태태의 볼펜이 똥을 너무 자주 많이 싸네...\n또 똥치워야겠다...",
-            "deadline": null,
-            "last_modified": 1611123563.719116,
-            "state": "todo"
-        },
-        {
-            "identifier": 5,
-            "title": "라자냐 재료사러 가기",
-            "body": "라자냐면, 올리브유, 모짜렐라치즈, 살라미 또는 시판 햄, 가지, 양소이버섯, 다진마늘(1스푼), 양파(1/2개), 다진소고기(200g), 시판 토마토소스, 소금, 후추, 베샤멜소스 - 버터(40g), 밀가루(50g), 우유(250ml)",
-            "deadline": 1611123563.719116,
-            "state": "doing",
-            "last_modified": 1611121563.719116
-        },
-        {
-            "identifier": 4,
-            "title": "일기쓰기",
-            "body": "난...ㄱㅏ끔...일ㄱㅣ를 쓴ㄷㅏ...",
-            "deadline": 1611193563.719116,
-            "state": "done",
-            "last_modified": 1611123563.719116,
-        }
-    	]
-    }
-    ```
-
     
 
 ## 할 일 등록
