@@ -10,6 +10,8 @@
 
 4. [할 일 삭제](#할-일-삭제)
 
+5. [에러](#에러)
+
 
 ## 할 일 목록 조회
 
@@ -17,13 +19,12 @@
 
 - Path: {[base_url](#Project-Manage-API-Document)}/items
 
+- Content-Type: application-json
+
 - Request Body - NOT Required
 
 - Response Body
-
-  - Content-Type: application-json
-
-  - case1
+   >  HTTP Status Success Code: 200
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
@@ -37,7 +38,7 @@
     | deadline      | Number(Optional) | 할 일 기한(unix_timestamp)             |
     | last_modified | Number           | 마지막으로 수정된 날짜(unix_timestamp) |
 
-  - Success sample case 1
+  - Success sample 
 
     ```json
     [
@@ -89,9 +90,9 @@
 
 - Path: {[base_url](#Project-Manage-API-Document)}/item
 
-- Request Body
+- Content-Type: application-json
 
-  - Content-Type: application-json
+- Request Body
 
     | Key      | Type   | Requirement | Description                |
     | -------- | ------ | ----------- | -------------------------- |
@@ -111,11 +112,8 @@
     }
     ```
 
-    
-
 - Response Body
-
-  - Content-Type: application-json
+   >  HTTP Status Success Code: 201
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
@@ -148,9 +146,9 @@
 
 - Path: {[base_url](#Project-Manage-API-Document)}/item/{identifier}
 
-- Request Body
+- Content-Type: application-json
 
-  - Content-Type: application-json
+- Request Body
 
     | Key      | Type   | Requirement | Description                |
     | -------- | ------ | ----------- | -------------------------- |
@@ -170,11 +168,9 @@
     }
     ```
 
-    
-
+   
 - Response Body
-
-  - Content-Type: application-json
+   >  HTTP Status Success Code: 200
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
@@ -207,11 +203,12 @@
 
 - Path: {[base_url](#Project-Manage-API-Document)}/item/{identifier}
 
+- Content-Type: application-json
+
 - Request Body - NOT Required
 
 - Response Body
-
-  - Content-Type: application-json
+   >  HTTP Status Success Code: 200
 
     | Key           | Type             | Description                            |
     | ------------- | ---------------- | -------------------------------------- |
@@ -224,7 +221,7 @@
 
   - Success sample
 
-    ```json
+```json
     {
           "id": 3,
           "title": "TIL 작성하기",
@@ -233,4 +230,37 @@
           "deadline": null,
           "last_modified": 1611121563.719116
     }
-    ```
+```
+
+
+
+## 에러
+- Response Body
+
+     |Key|Type|Description|
+     |--|--|--|
+     |error|Bool|true - 에러가 발생했을때만 해당 reponse 전송됨|
+     |reason|String|에러 내용|
+
+- Error sample
+     ```json
+    {
+          "error": true,
+          "reason": "Unsupported Media Type"
+    }
+     ```
+
+- reason 정리
+     |Reason|Description|
+     |--|--|
+     |Not Found|주소가 잘못되었음(없는 id 포함)|
+     |Unsupported Media Type|Content-Type이 application/json인 헤더가 필요함|
+     |id is not a(n) Integer|id은(는) Integer 타입이어야 함|
+     |title cannot be null|title은(는) null이 될 수 없음|
+     |body cannot be null|body은(는) null이 될 수 없음|
+     |state cannot be null|state은(는) null이 될 수 없음|
+     |title is not a(n) String|title은(는) String 타입이어야 함|
+     |body is not a(n) String|body은(는) String 타입이어야 함|
+     |state is not a(n) String|state은(는) String 타입이어야 함|
+     |deadline is not a(n) Double|deadline은(는) Double 타입이어야 함|
+     |state is not todo, doing, or done|state는 todo, doing, done만 가능함|
