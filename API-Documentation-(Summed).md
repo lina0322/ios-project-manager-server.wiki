@@ -253,8 +253,9 @@
 - reason 정리
      |Reason|Description|
      |--|--|
-     |Not Found|주소가 잘못되었음(없는 id 포함)|
      |Unsupported Media Type|Content-Type이 application/json인 헤더가 필요함|
+     |The given data was not valid JSON. for key |잘못된 JSON 형식임|
+     |Not Found|주소가 잘못되었음(없는 id 포함)|
      |id is not a(n) Integer|id은(는) Integer 타입이어야 함|
      |title cannot be null|title은(는) null이 될 수 없음|
      |body cannot be null|body은(는) null이 될 수 없음|
@@ -269,4 +270,6 @@
      |state is required|state이(가) 존재해야함|
      |title is greater than maximum of 500 character(s)|title의 글자수는 500자 이하여야 함|
      |body is greater than maximum of 1000 character(s)|body의 글자수는 1000자 이하여야 함|
-     |The given data was not valid JSON. for key |잘못된 JSON 형식임| 
+     |...|...|
+
+     > 기술되지 않은 error가 존재할 수 있으며, 위와 마찬가지로 이유가 reason에 명시됨
