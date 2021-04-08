@@ -264,3 +264,9 @@
      |state is not a(n) String|state은(는) String 타입이어야 함|
      |deadline is not a(n) Double|deadline은(는) Double 타입이어야 함|
      |state is not todo, doing, or done|state는 todo, doing, done만 가능함|
+     |title is required|title이(가) 존재해야함|
+     |body is required|body이(가) 존재해야함|
+     |state is required|state이(가) 존재해야함|
+     |title is greater than maximum of 500 character(s)|title의 글자수는 500자 이하여야 함|
+     |body is greater than maximum of 1000 character(s)|body의 글자수는 1000자 이하여야 함|
+     |The given data was not valid JSON. for key |잘못된 JSON 형식임| 
